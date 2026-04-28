@@ -1,0 +1,5 @@
+{
+	"ext": "ts,html",
+	"exec": "tsx watch src/index.ts",
+	"watch": ["src"]
+}

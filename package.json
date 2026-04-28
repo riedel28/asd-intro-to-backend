@@ -1,0 +1,27 @@
+{
+	"name": "asd-intro-to-backend",
+	"version": "1.0.0",
+	"description": "",
+	"license": "ISC",
+	"author": "",
+	"type": "module",
+	"main": "index.js",
+	"scripts": {
+		"build": "tsc",
+		"dev": "nodemon"
+	},
+	"dependencies": {
+		"express": "^5.2.1",
+		"nunjucks": "^3.2.4"
+	},
+	"devDependencies": {
+		"@types/express": "^5.0.6",
+		"@types/node": "^25.6.0",
+		"@types/nunjucks": "^3.2.6",
+		"nodemon": "^3.1.14",
+		"prettier": "^3.8.3",
+		"prettier-plugin-jinja-template": "^2.1.0",
+		"tsx": "^4.20.5",
+		"typescript": "^6.0.3"
+	}
+}

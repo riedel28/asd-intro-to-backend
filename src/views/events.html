@@ -1,0 +1,11 @@
+{% extends '_base.html' %}
+{% import "macros/events.html" as eventMacros %}
+
+{% block content %}
+<h2>Events</h2>
+{% for event in events %}
+    {{ eventMacros.Event(event) }}
+  {% else %}
+    <p>No events scheduled</p>
+  {% endfor %}
+{% endblock %}

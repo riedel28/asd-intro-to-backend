@@ -1,0 +1,10 @@
+{% macro Event(event) %}
+<div>
+      <h3>{{ event.name }}</h3>
+      <p>{{ event.date }} - {{ event.location }}</p>
+
+      {% if event.soldOut %}
+        <span>Sold Out</span>
+      {% endif %}
+    </div>
+{% endmacro %}
